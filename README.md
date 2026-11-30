@@ -4,7 +4,7 @@
 
 **▶ 遊ぶ：https://kamabokoinu.github.io/cb77-7a7c8a9e/**
 
-映画『ワンス・アポン・ア・タイム・イン・ハリウッド』と小説『The Further Mis-Adventures of Cliff Booth』をもとにした、非公式のファンゲームです。
+映画『ワンス・アポン・ア・タイム・イン・ハリウッド』と、その続編映画『The Further Mis-Adventures of Cliff Booth』をもとにした、非公式のファンゲームです。
 
 ## あらすじ
 
